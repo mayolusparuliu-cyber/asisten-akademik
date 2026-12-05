@@ -1,0 +1,110 @@
+{
+  "jadwal_kuliah": {
+    "label": "Jadwal Kuliah",
+    "keywords": [
+      "jadwal kuliah",
+      "jadwal kelas",
+      "jam kuliah",
+      "mata kuliah hari ini",
+      "kuliah kapan"
+    ],
+    "answer": "Untuk mengetahui jadwal kuliah, periksa kalender atau portal akademik resmi kampus. Chatbot ini belum terhubung ke jadwal pribadi mahasiswa, jadi tidak dapat memastikan jam dan ruang kelas Anda."
+  },
+  "tugas": {
+    "label": "Tugas Mahasiswa",
+    "keywords": [
+      "tugas",
+      "pengumpulan tugas",
+      "deadline",
+      "batas pengumpulan",
+      "tugas kuliah"
+    ],
+    "answer": "Informasi tugas dan batas pengumpulan sebaiknya diperiksa melalui LMS atau arahan dosen pengampu. Pastikan membaca instruksi, format berkas, dan tenggat yang tercantum."
+  },
+  "uts": {
+    "label": "Ujian Tengah Semester",
+    "keywords": [
+      "uts",
+      "ujian tengah semester",
+      "jadwal uts",
+      "materi uts"
+    ],
+    "answer": "Informasi jadwal, ruang, dan ketentuan UTS mengikuti pengumuman resmi kampus atau dosen. Periksa LMS dan pengumuman kelas untuk informasi terbaru."
+  },
+  "uas": {
+    "label": "Ujian Akhir Semester",
+    "keywords": [
+      "uas",
+      "ujian akhir semester",
+      "jadwal uas",
+      "materi uas"
+    ],
+    "answer": "Informasi UAS mengikuti pengumuman resmi dosen dan kampus. Periksa jadwal ujian, bentuk penilaian, ketentuan pengumpulan, serta materi yang diujikan."
+  },
+  "dosen": {
+    "label": "Informasi Dosen",
+    "keywords": [
+      "dosen",
+      "pengampu",
+      "kontak dosen",
+      "nama dosen",
+      "menghubungi dosen"
+    ],
+    "answer": "Informasi nama dan kontak dosen dapat dilihat pada portal akademik atau halaman resmi program studi. Gunakan kanal komunikasi resmi dan bahasa yang sopan saat menghubungi dosen."
+  },
+  "nilai": {
+    "label": "Informasi Nilai",
+    "keywords": [
+      "nilai",
+      "nilai saya",
+      "cek nilai",
+      "nilai mata kuliah",
+      "hasil ujian"
+    ],
+    "answer": "Nilai mata kuliah dapat diperiksa melalui portal akademik apabila dosen sudah memublikasikannya. Jika nilai belum muncul, tanyakan kepada dosen pengampu atau bagian akademik."
+  },
+  "krs": {
+    "label": "Kartu Rencana Studi (KRS)",
+    "keywords": [
+      "krs",
+      "kartu rencana studi",
+      "ambil mata kuliah",
+      "pengisian krs",
+      "isi krs"
+    ],
+    "answer": "KRS digunakan untuk merencanakan mata kuliah yang akan diambil pada semester berjalan. Perhatikan periode pengisian, prasyarat mata kuliah, dan batas SKS sesuai ketentuan akademik."
+  },
+  "khs": {
+    "label": "Kartu Hasil Studi (KHS)",
+    "keywords": [
+      "khs",
+      "kartu hasil studi",
+      "hasil studi",
+      "transkrip semester"
+    ],
+    "answer": "KHS memuat hasil studi mahasiswa pada suatu semester. Periksa melalui portal akademik setelah nilai diumumkan dan hubungi bagian akademik jika terdapat data yang tidak sesuai."
+  },
+  "pembayaran": {
+    "label": "Pembayaran Kuliah",
+    "keywords": [
+      "pembayaran",
+      "biaya kuliah",
+      "uang kuliah",
+      "tagihan kuliah",
+      "ukt",
+      "angsuran"
+    ],
+    "answer": "Informasi tagihan, nominal, dan metode pembayaran harus dikonfirmasi melalui portal atau bagian keuangan resmi kampus. Jangan membagikan PIN, kata sandi, atau kode OTP kepada siapa pun."
+  },
+  "kalender": {
+    "label": "Kalender Akademik",
+    "keywords": [
+      "kalender akademik",
+      "kalender kuliah",
+      "awal semester",
+      "libur kuliah",
+      "tanggal akademik"
+    ],
+    "answer": "Kalender akademik berisi jadwal kegiatan seperti awal dan akhir semester, masa pengisian KRS, ujian, serta libur akademik. Gunakan kalender resmi kampus untuk tanggal yang berlaku."
+  }
+}
